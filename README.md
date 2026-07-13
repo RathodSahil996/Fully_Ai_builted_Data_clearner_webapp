@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # DataClean Studio
 
 A Streamlit web app for cleaning CSV / Excel / TXT files and building charts,
@@ -48,3 +49,6 @@ Then open the local URL Streamlit prints (usually `http://localhost:8501`).
   leaves your machine unless you deploy the app to a server yourself.
 - To deploy: this is a standard Streamlit app, so it works as-is on Streamlit
   Community Cloud, Docker, or any host that can run `streamlit run app.py`.
+=======
+# Fully_Ai_builted_Data_clearner_webapp
+>>>>>>> 84c88acada225da2c9c3843a2dd356d27db47c11
